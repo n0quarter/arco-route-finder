@@ -1,0 +1,2202 @@
+[
+  {
+    "slug": "valium-parete-pezol-sud",
+    "routeName": "Valium",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "via-70-san-paolo-arco",
+    "routeName": "Via 70°",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "il-corno-unico-parete-san-paolo-arco",
+    "routeName": "Il Corno Unico",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "hoppetosse-schwarzwand-glaning",
+    "routeName": "Hoppetosse",
+    "wallName": "Schwarzwand Glaning"
+  },
+  {
+    "slug": "via-essusiai-coste-dellanglone",
+    "routeName": "Via Essusiai",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "fra-vecio-variante-rupe-di-santa-massenza",
+    "routeName": "Fra Vecio Variante",
+    "wallName": "Rupe di Santa Massenza"
+  },
+  {
+    "slug": "20-anniversario-parete-san-paolo-arco",
+    "routeName": "20 Anniversario",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "nicole-23-rupe-di-santa-massenza",
+    "routeName": "Nicole 23",
+    "wallName": "Rupe di Santa Massenza"
+  },
+  {
+    "slug": "via-giada-kurwi-placconata",
+    "routeName": "Via Giada Kurwi",
+    "wallName": "Placconata"
+  },
+  {
+    "slug": "via-archangelo-coste-dell-anglone",
+    "routeName": "Via Archangelo",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "fiore-di-corallo-mandrea",
+    "routeName": "Fiore di Corallo",
+    "wallName": "Mandrea"
+  },
+  {
+    "slug": "der-blaue-reiter-il-cavaliere-blu-padaro",
+    "routeName": "Der blaue Reiter (Il cavaliere blu)",
+    "wallName": "Padaro"
+  },
+  {
+    "slug": "aufwind-durrerspitze",
+    "routeName": "Aufwind",
+    "wallName": "Durrerspitze"
+  },
+  {
+    "slug": "via-della-modestia-torre-modestia",
+    "routeName": "Via della Modestia",
+    "wallName": "Torre Modestia"
+  },
+  {
+    "slug": "una-per-tutti-regina-del-lago-val-di-ledro",
+    "routeName": "Una per tutti",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "huldigung-des-prusik-monte-piana",
+    "routeName": "Huldigung des Prusik",
+    "wallName": "Monte Piana"
+  },
+  {
+    "slug": "kilbneniz-monte-piana",
+    "routeName": "Kilbneniz",
+    "wallName": "Monte Piana"
+  },
+  {
+    "slug": "garda-lake-parete-pezol",
+    "routeName": "Garda Lake",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "quergongwalli-diagonal-alley-seitner-berg",
+    "routeName": "Quergongwalli",
+    "wallName": "Seitner Wände"
+  },
+  {
+    "slug": "cojote-pfattner-waende",
+    "routeName": "Cojote",
+    "wallName": "Pfattner Wände"
+  },
+  {
+    "slug": "batteria-volante-punta-kafman",
+    "routeName": "Batteria Volante",
+    "wallName": "Punta Kafman"
+  },
+  {
+    "slug": "tg-route-val-di-ledro",
+    "routeName": "TG Route",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-della-vipera-punta-dallago",
+    "routeName": "Via della Vipera",
+    "wallName": "Punta Dallago"
+  },
+  {
+    "slug": "weg-durch-die-wasserstreifen-durrerspitze-suedwand",
+    "routeName": "Weg durch die Wasserstreifen",
+    "wallName": "Durrerspitze"
+  },
+  {
+    "slug": "compay-segundo-col-de-limedes",
+    "routeName": "Compay Segundo",
+    "wallName": "Col de Limedes"
+  },
+  {
+    "slug": "hot-and-cold-monte-piano-nordwand",
+    "routeName": "Hot and Cold",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "zugabe-magerstein-suedwestwand",
+    "routeName": "Zugabe",
+    "wallName": "Magerstein"
+  },
+  {
+    "slug": "plotten-nos-verdinser-plattenspitz",
+    "routeName": "Plotten Nos",
+    "wallName": "Verdinser Plattenspitz"
+  },
+  {
+    "slug": "attimo-fuggente-placche-di-baone",
+    "routeName": "Attimo Fuggente",
+    "wallName": "Placche di Baone"
+  },
+  {
+    "slug": "fomo-hintere-geierwand",
+    "routeName": "Fomo",
+    "wallName": "Hintere Geierwand"
+  },
+  {
+    "slug": "via-lo-scansafatiche-san-paolo-arco",
+    "routeName": "Via Lo scansafatiche",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "alba-corallina-rupe-di-santa-massenza",
+    "routeName": "Alba Corallina",
+    "wallName": "Rupe di Santa Massenza"
+  },
+  {
+    "slug": "le-la-via-del-marco-antiscudo-cima-alle-coste",
+    "routeName": "Le la via del Marco",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "tetto-zambaldi-colodri",
+    "routeName": "Tetto Zambaldi",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "giopia-monte-brione",
+    "routeName": "Giopia",
+    "wallName": "Monte Brione"
+  },
+  {
+    "slug": "latraccia-nobiliata-parete-san-paolo-nord",
+    "routeName": "Latraccia nobiliata",
+    "wallName": "Parete San Paolo Nord"
+  },
+  {
+    "slug": "il-sole-dell-inverno-parete-pezol",
+    "routeName": "Il sole dell inverno",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "seconda-ondata-cima-capi",
+    "routeName": "Seconda ondata",
+    "wallName": "Cima Capi"
+  },
+  {
+    "slug": "viechele-st-jakob",
+    "routeName": "Viechele",
+    "wallName": "St. Jakob"
+  },
+  {
+    "slug": "kinderfreuden-unterglaning-viperwand",
+    "routeName": "Kinderfreuden",
+    "wallName": "Unterglaning Viperwand"
+  },
+  {
+    "slug": "gioia-e-felicita-parete-san-paolo",
+    "routeName": "Gioia e Felicita",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-degli-amici-parete-san-paolo",
+    "routeName": "Via degli amici",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "in-memoria-di-ugo-ischia-parete-san-paolo-arco",
+    "routeName": "In memoria di Ugo Ischia",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "ghiro-in-tondo-parete-dell-ir",
+    "routeName": "Ghiro in Tondo",
+    "wallName": "Parete dell'Ir"
+  },
+  {
+    "slug": "via-katl-san-paolo-arco",
+    "routeName": "Via Katl",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "voglia-di-crederci-torre-di-pietramurata",
+    "routeName": "Voglia di Crederci",
+    "wallName": "Torre di Pietramurata"
+  },
+  {
+    "slug": "cobra-croz-delle-mirandole",
+    "routeName": "Via Cobra",
+    "wallName": "Croz delle Mirandole"
+  },
+  {
+    "slug": "mutterfreuden-unterglaning-viperwand",
+    "routeName": "Mutterfreuden",
+    "wallName": "Unterglaning Viperwand"
+  },
+  {
+    "slug": "thelema-2-sellaturm",
+    "routeName": "Thélema",
+    "wallName": "2. Sellaturm"
+  },
+  {
+    "slug": "gluehweinfee-piz-ciavazes",
+    "routeName": "Glühweinfee",
+    "wallName": "Piz Ciavazes"
+  },
+  {
+    "slug": "parete-di-sherwood",
+    "routeName": "Parete di Sherwood",
+    "wallName": null
+  },
+  {
+    "slug": "summer-revival-geierwand",
+    "routeName": "Summer Revival",
+    "wallName": "Geierwand"
+  },
+  {
+    "slug": "archai-coste-dell-anglone",
+    "routeName": "Via Archai",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-del-missile-monte-casale",
+    "routeName": "Via del Missile",
+    "wallName": "Monte Casale"
+  },
+  {
+    "slug": "la-piccola-verticalita-coste-dell-anglone",
+    "routeName": "La piccola verticalita",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-esculapio-padaro",
+    "routeName": "Via Esculapio",
+    "wallName": "Padaro"
+  },
+  {
+    "slug": "via-della-rampa-padaro",
+    "routeName": "Via della Rampa",
+    "wallName": "Padaro"
+  },
+  {
+    "slug": "via-delle-fontane-parete-die-mandrea",
+    "routeName": "Via delle Fontane",
+    "wallName": "Mandrea"
+  },
+  {
+    "slug": "la-criniera-castana",
+    "routeName": "La criniera castana",
+    "wallName": "Monte Casale"
+  },
+  {
+    "slug": "non-per-tutti-pietramurata",
+    "routeName": "Non per Tutti",
+    "wallName": "Monte Casale"
+  },
+  {
+    "slug": "manuines-croce-di-ceniga",
+    "routeName": "Manuines",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "haselburgriss-seitner-waende",
+    "routeName": "Haselburgriss",
+    "wallName": "Seitner Wände"
+  },
+  {
+    "slug": "il-cuore-d-oro-coste-dell-anglone",
+    "routeName": "Il cuore d oro",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "kopie-aramsamsanna-pilastro-di-misurina",
+    "routeName": "Westriss",
+    "wallName": "Pilastro di Misurina"
+  },
+  {
+    "slug": "boicottiamo-il-cretino-antiscudo-cima-alle-coste",
+    "routeName": "Boicottiamo il Cretino",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "etamo-abich-hochflachkofel-ostwand",
+    "routeName": "Etamo Abich",
+    "wallName": "Hochflachkofel"
+  },
+  {
+    "slug": "mayerl-verschneidung-heiligkreuzkofel",
+    "routeName": "Mayerl Verschneidung",
+    "wallName": "Heiligkreuzkofel"
+  },
+  {
+    "slug": "chernobyl-sass-dlacia",
+    "routeName": "Chernobyl",
+    "wallName": "Sass Dlacia"
+  },
+  {
+    "slug": "fiameskante-spigolo-jori-punta-fiames",
+    "routeName": "Fiameskante",
+    "wallName": "Punta Fiames"
+  },
+  {
+    "slug": "nane-fuehre-verdinser-plattenspitz",
+    "routeName": "Nane Führe",
+    "wallName": "Verdinser Plattenspitz"
+  },
+  {
+    "slug": "i-tre-soci-antiscudo-cima-alle-coste",
+    "routeName": "I tre soci",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "di-tutto-un-po-coste-dell-anglone",
+    "routeName": "Di tutto un po",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "dioniso-arco-san-paolo",
+    "routeName": "Dioniso",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "persephone-parete-san-paolo-arco",
+    "routeName": "Persephone",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "plasmata-monte-baone-arco",
+    "routeName": "Plasmata",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "via-cristina-monte-casale",
+    "routeName": "Via Cristina",
+    "wallName": "Monte Casale"
+  },
+  {
+    "slug": "non-solo-pane-monte-casale-valle-del-sarca",
+    "routeName": "Non solo Pane",
+    "wallName": "Monte Casale"
+  },
+  {
+    "slug": "spigolo-maxentia-due-laghi",
+    "routeName": "Spigolo Maxentia",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "piccolo-diedro-m-k-due-laghi",
+    "routeName": "Piccolo Diedro M K",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "bozener-gartenschautage-seiter-waende",
+    "routeName": "Bozener Gartenschautage",
+    "wallName": "Seitner Wände"
+  },
+  {
+    "slug": "isis-arco-san-paolo",
+    "routeName": "Isis",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "demetra-arco-san-paolo",
+    "routeName": "Demetra",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "romantica-mandrea",
+    "routeName": "Romantica",
+    "wallName": "Mandrea"
+  },
+  {
+    "slug": "diedro-martini-cima-alle-coste",
+    "routeName": "Diedro Martini",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "pfunderer-perle-pfunderer-berge",
+    "routeName": "Pfunderer Perle",
+    "wallName": "Pfunderer Berge"
+  },
+  {
+    "slug": "suesses-oder-saures-monte-piano-nordwand",
+    "routeName": "Süßes oder Saures",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "links-vor-rechts-monte-piano-nordwand",
+    "routeName": "Links vor Rechts",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "gritschplatte-ifinger",
+    "routeName": "Dachschaden",
+    "wallName": "Gritschplatte Ifinger"
+  },
+  {
+    "slug": "waterloo-monte-piano-nordwand",
+    "routeName": "Waterloo",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "golden-delicious-rienzwand",
+    "routeName": "Golden Delicious",
+    "wallName": "Rienzwand"
+  },
+  {
+    "slug": "projekt-kk-neuner",
+    "routeName": "Projekt KK",
+    "wallName": "Neuner"
+  },
+  {
+    "slug": "le-striun-de-fanes",
+    "routeName": "Le Striun de Fanes",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "hinterm-horizont-furcia-rossa",
+    "routeName": "Hinterm Horizont",
+    "wallName": "Furcia Rossa"
+  },
+  {
+    "slug": "gertraudi-gonnawond",
+    "routeName": "Ge(r)traudi",
+    "wallName": "Gonnawond"
+  },
+  {
+    "slug": "freiheitsliebe-gamsplatte-ilfinger",
+    "routeName": "Freiheitsliebe",
+    "wallName": "Gamsplatte Ifinger"
+  },
+  {
+    "slug": "opium-fuer-volk-staller-sattel",
+    "routeName": "Opium fürs Volk",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "hungriges-herz-monte-piano-nordwand",
+    "routeName": "Hungriges Herz",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "sguarauunda-coste-dell-anglone",
+    "routeName": "Sguarauunda",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "lumaca-schnecke-monte-baone-arco",
+    "routeName": "Lumaca",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "stile-di-vita-parete-dos-casina",
+    "routeName": "Stile di Vita",
+    "wallName": "Parete Dos Casina"
+  },
+  {
+    "slug": "penelope-parete-san-paolo-arco",
+    "routeName": "Penelope",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "transeamus-cima-alle-coste",
+    "routeName": "Transeamus",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "via-falcone-cima-bal-val-di-ledro",
+    "routeName": "Via Falcone",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "gelato-piccolo-dain",
+    "routeName": "Gelato",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "il-cielo-sopra-bolzano-seitner-waende",
+    "routeName": "Il Cielo Sopra Bolzano",
+    "wallName": "Seitner Wände"
+  },
+  {
+    "slug": "clessidra-parete-pezol",
+    "routeName": "Clessidra",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "via-sol-minore-val-di-ledro",
+    "routeName": "Via Sol Minore",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "frog-coste-dell-anglone",
+    "routeName": "Frog",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-ernia-val-di-ledro",
+    "routeName": "Via Ernia",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "pilastro-centrale-monte-baone-arco",
+    "routeName": "Pilastro Centrale",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "metamorfosi-monte-baone-arco",
+    "routeName": "Metamorfosi",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "nagelstudio-dreifingerspitze",
+    "routeName": "Nagelstudio",
+    "wallName": "Dreifingerspitze"
+  },
+  {
+    "slug": "via-giubileo-due-laghi",
+    "routeName": "Via Giubileo",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "picola-nizza-de-trent-due-laghi",
+    "routeName": "Picola Nizza de Trent",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "peler-scivolo-delle-marocche",
+    "routeName": "Peler",
+    "wallName": "Scivolo delle Marocche"
+  },
+  {
+    "slug": "ora-scivolo-delle-marocche",
+    "routeName": "Ora",
+    "wallName": "Scivolo delle Marocche"
+  },
+  {
+    "slug": "vento-di-ponale-scivolo-delle-marocche",
+    "routeName": "Vento di Ponale",
+    "wallName": "Scivolo delle Marocche"
+  },
+  {
+    "slug": "kopie-ora-scivolo-delle-marocche",
+    "routeName": "Vent da Mont",
+    "wallName": "Scivolo delle Marocche"
+  },
+  {
+    "slug": "wintergarten-glaning-bei-bozen",
+    "routeName": "Wintergarten",
+    "wallName": "Glaning bei Bozen"
+  },
+  {
+    "slug": "via-dante-dassati-parete-pezol",
+    "routeName": "Via Dante Dassati",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "cresta-del-pezol-parete-pezol",
+    "routeName": "Cresta del Pezol",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "via-oksana-coste-dell-anglone",
+    "routeName": "Via Oksana",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "doctor-scintilla-piz-ciavazes-nordwestwand",
+    "routeName": "Doctor Scintilla",
+    "wallName": "Piz Ciavazes"
+  },
+  {
+    "slug": "minuetto-a-ceniga-coste-dell-anglone",
+    "routeName": "Minuetto a Ceniga",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "moos-party-glaning-bei-bozen",
+    "routeName": "Moos Party",
+    "wallName": "Glaning bei Bozen"
+  },
+  {
+    "slug": "via-claudia",
+    "routeName": "Claudia 22",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "via-follie-dautonno-val-di-ledro",
+    "routeName": "Via follie D'Autonno",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "lara-coste-dell-anglone",
+    "routeName": "Lara",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "direkte-kleiner-hochgall-durrer-spitze",
+    "routeName": "Direkte",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "via-dell-incontro-parete-dell-ir",
+    "routeName": "Via dell incontro",
+    "wallName": "Parete dell'Ir"
+  },
+  {
+    "slug": "traversi-perversi-coste-dell-anglone",
+    "routeName": "Traversi Perversi",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-bacco-tabacco-e-venere-val-di-ledro",
+    "routeName": "Via Bacco, Tabacco e Venere",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "ciao-rita-parete-pezol",
+    "routeName": "Ciao Rita",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "regina-del-lago-zio-genio-val-di-ledro",
+    "routeName": "Regina del Lago",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "vaterfreuden-unterglaning-viperwand",
+    "routeName": "Vaterfreuden",
+    "wallName": "Unterglaning Viperwand"
+  },
+  {
+    "slug": "princess-soreghina-furcia-rossa",
+    "routeName": "Princess Soreghina",
+    "wallName": "Furcia Rossa"
+  },
+  {
+    "slug": "semiramide-val-di-ledro",
+    "routeName": "Semiramide",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "tamersc-fant-sas-dai-tamersc",
+    "routeName": "Tamersc Fant",
+    "wallName": "Sas dai Tamersc"
+  },
+  {
+    "slug": "la-gana-tla-pera-neunerplatte-sas-dles-nue",
+    "routeName": "La Gana tla pera",
+    "wallName": "Neunerplatte"
+  },
+  {
+    "slug": "aramsamsanna-pilastro-di-misurina",
+    "routeName": "AramsamsAnna",
+    "wallName": "Pilastro di Misurina"
+  },
+  {
+    "slug": "il-sole-che-solleva-parete-san-paolo-sued",
+    "routeName": "Il sole che solleva",
+    "wallName": "Placconata"
+  },
+  {
+    "slug": "hausbergkante-rauchkofel",
+    "routeName": "Hausbergkante",
+    "wallName": "Rauchkofel"
+  },
+  {
+    "slug": "moulin-rouge-rotwand",
+    "routeName": "Moulin Rouge",
+    "wallName": "Rotwand"
+  },
+  {
+    "slug": "il-veccio-leone-e-la-giovane-fifona-tofana",
+    "routeName": "Il Veccio Leone e la Giovane Fifona",
+    "wallName": "Tofana"
+  },
+  {
+    "slug": "hoassteifl-gumpalspitzen",
+    "routeName": "Hoassteifl",
+    "wallName": "Gumpalspitzen"
+  },
+  {
+    "slug": "sulle-pance-del-pezol-parete-pezol",
+    "routeName": "Sulle Pance del Pezol",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "su-e-giu-via-su-e-giu-val-di-ledro",
+    "routeName": "Su e Giu",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-lety-parete-san-paolo",
+    "routeName": "Via Lety",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "il-sogno-di-carlo-cima-capi",
+    "routeName": "Il sogno di Carlo",
+    "wallName": "Cima Capi"
+  },
+  {
+    "slug": "via-edera-monte-baone-arco",
+    "routeName": "Via Edera",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "guide-alpine-monte-baone-arco",
+    "routeName": "Guide Alpine",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "dor-riss-grawand",
+    "routeName": "Dor Riss",
+    "wallName": "Grawand"
+  },
+  {
+    "slug": "die-orange-grawand",
+    "routeName": "Die Orange",
+    "wallName": "Grawand"
+  },
+  {
+    "slug": "il-cadetto-del-lago-cima-capi",
+    "routeName": "Il Cadetto del Lago",
+    "wallName": "Cima Capi"
+  },
+  {
+    "slug": "due-spigoli-due-lagi",
+    "routeName": "Due Spigoli",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "via-gmd-due-laghi",
+    "routeName": "Via GMD",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "via-del-gufetto-parete-dell-ir",
+    "routeName": "Via del Gufetto",
+    "wallName": "Parete dell'Ir"
+  },
+  {
+    "slug": "via-zanetti-due-laghi",
+    "routeName": "Via Zanetti",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "via-messalina-val-di-ledro",
+    "routeName": "Via Messalina",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-cercando-la-trincea-parete-pezol",
+    "routeName": "Via Cercando la trincea",
+    "wallName": "Parete Pezol"
+  },
+  {
+    "slug": "hohe-wand-suedwestgrat",
+    "routeName": "Hohe Wand Südwestgrat",
+    "wallName": null
+  },
+  {
+    "slug": "via-donne-di-cuori-val-di-ledro",
+    "routeName": "Via Donne di Cuori",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-viagra-val-di-ledro",
+    "routeName": "Via Viagra",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "heimspiel-magerstein-suedwestpfeiler",
+    "routeName": "Heimspiel",
+    "wallName": "Magerstein"
+  },
+  {
+    "slug": "via-aphrodite-arco-san-paolo",
+    "routeName": "Via Aphrodite",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "heimatbuehne-magerstein-suedwestwand",
+    "routeName": "Heimatbühne",
+    "wallName": "Magerstein"
+  },
+  {
+    "slug": "via-sulle-tracce-di-dario-parete-san-paolo",
+    "routeName": "Via Sulle tracce di Dario",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "licht-und-schatten-zentraler-suedpfeiler-durrerspitze",
+    "routeName": "Licht und Schatten",
+    "wallName": "Durrerspitze"
+  },
+  {
+    "slug": "quanto-ci-manca-grosse-ohrenspitze",
+    "routeName": "Quanto ci manca?",
+    "wallName": "Große Ohrenspitze"
+  },
+  {
+    "slug": "via-favola-ledrense-val-di-ledro",
+    "routeName": "Via Favola Ledrense",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "bella-e-cattiva-val-di-ledro",
+    "routeName": "Bella e Cattiva",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-settimo-cielo-val-di-ledro",
+    "routeName": "Via Settimo Cielo",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "kluckner-sartori-parete-dallas",
+    "routeName": "Kluckner Sartori",
+    "wallName": "Parete Dallas"
+  },
+  {
+    "slug": "schlafender-indianer-dreifingerspitze",
+    "routeName": "Schlafender Indianer",
+    "wallName": "Dreifingerspitze"
+  },
+  {
+    "slug": "giuro-che-e-lultima-cima-alle-coste",
+    "routeName": "Giuro che e l'ultima",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "via-sandra-croce-di-ceniga",
+    "routeName": "Via Sandra",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "babilonia-val-di-ledro",
+    "routeName": "Babilonia",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "scoiattoli-kante-westliche-zinne",
+    "routeName": "Scoiattoli Kante",
+    "wallName": "Westliche Zinne"
+  },
+  {
+    "slug": "5-labyrinth-heiligkreuzkofel",
+    "routeName": "5. Labyrinth",
+    "wallName": "Heiligkreuzkofel"
+  },
+  {
+    "slug": "solist-apostel",
+    "routeName": "Solist",
+    "wallName": "Apostel"
+  },
+  {
+    "slug": "zeitlos-grosse-ohrenspitze-1-suedwestpfeiler",
+    "routeName": "Zeitlos",
+    "wallName": "Große Ohrenspitze"
+  },
+  {
+    "slug": "sorgenfresser-seekofel",
+    "routeName": "Sorgenfresser",
+    "wallName": "Seekofel"
+  },
+  {
+    "slug": "sonntagsspaziergang-glaning-bei-bozen",
+    "routeName": "Sonntagsspaziergang",
+    "wallName": "Glaning bei Bozen"
+  },
+  {
+    "slug": "homeoffice-staller-sattel",
+    "routeName": "Homeoffice",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "streichelzoo-nordseite-paresberg",
+    "routeName": "Streichelzoo",
+    "wallName": "Nordseite Paresberg"
+  },
+  {
+    "slug": "pilastro-themis-parete-san-paolo-arco",
+    "routeName": "Pilastro Themis",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "dirty-flirty-glaning-bei-bozen",
+    "routeName": "Dirty Flirty",
+    "wallName": "Glaning bei Bozen"
+  },
+  {
+    "slug": "vetter-tom-erster-sellaturm",
+    "routeName": "Vetter Tom",
+    "wallName": "Erster Sellaturm"
+  },
+  {
+    "slug": "follia-destate-croce-di-ceniga",
+    "routeName": "Follia d'estate",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "via-per-luca-parete-san-paolo-arco",
+    "routeName": "Via Per Luca",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "gran-diedro-due-laghi",
+    "routeName": "Gran Diedro",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "opera-buffa-colodri",
+    "routeName": "Opera Buffa",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "blaettertoag-annaberg",
+    "routeName": "Blättertoag",
+    "wallName": "Annaberg"
+  },
+  {
+    "slug": "oachkatzlschwoaf-annaberg",
+    "routeName": "Oachkatzlschwoaf",
+    "wallName": "Annaberg"
+  },
+  {
+    "slug": "via-sesto-senso-val-di-ledro",
+    "routeName": "Via Sesto Senso",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "topo-gigio-val-di-ledro",
+    "routeName": "Topo Gigio",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "lebenslauf-kleiner-hochgall",
+    "routeName": "Lebenslauf",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "bepi-fuehre-cigoladeturm-zigoladeturm-ostwand",
+    "routeName": "Bepi-Führe",
+    "wallName": "Cigoladeturm (Zigoladeturm) Ostwand"
+  },
+  {
+    "slug": "hermelin-col-bechei-fanes",
+    "routeName": "Hermelin",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "querdenker-riepenleite-kleiner-hochgall",
+    "routeName": "Querdenker",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "have-a-nice-day-riepenleite-kleiner-hochgall",
+    "routeName": "Have a nice day",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "super-ciccio-val-di-ledro",
+    "routeName": "Super Ciccio",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "via-fiori-di-primavera-val-di-ledro",
+    "routeName": "Via Fiori di Primavera",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "the-king-of-fanes-parei-de-col-bechei",
+    "routeName": "The King of Fanes",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "fedele-dibona-pordoispitze",
+    "routeName": "Fedele-Dibona",
+    "wallName": "Pordoispitze"
+  },
+  {
+    "slug": "salami-am-campanile-comici-langkofel",
+    "routeName": "Salami am Campanile Comici",
+    "wallName": "Langkofel"
+  },
+  {
+    "slug": "laercha-riss-wagnerplatte",
+    "routeName": "Lärcha Riss",
+    "wallName": "Wagnerplatte"
+  },
+  {
+    "slug": "guldans-dachl-wagnerplatte",
+    "routeName": "Guldans Dachl",
+    "wallName": "Wagnerplatte"
+  },
+  {
+    "slug": "uno-durrerspitze",
+    "routeName": "Uno",
+    "wallName": "Durrerspitze"
+  },
+  {
+    "slug": "goodbye-1999-tofana",
+    "routeName": "Goodbye 1999",
+    "wallName": "Tofana"
+  },
+  {
+    "slug": "pilastro-pfeiler-tofana",
+    "routeName": "Pilastro-Pfeiler",
+    "wallName": "Tofana"
+  },
+  {
+    "slug": "backstage-kleine-zinne",
+    "routeName": "Backstage",
+    "wallName": "Kleine Zinne"
+  },
+  {
+    "slug": "soalzwirbler-grawand",
+    "routeName": "Soalzwirbler",
+    "wallName": "Grawand"
+  },
+  {
+    "slug": "in-ricordo-di-sten-parete-dallas",
+    "routeName": "In ricordo di Sten",
+    "wallName": "Parete Dallas"
+  },
+  {
+    "slug": "anche-le-donne-vogliono-arrampicare-coste-dell-anglone",
+    "routeName": "Anche le donne vogliono arrampicare",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "placca-centrale-croce-di-ceniga",
+    "routeName": "Placca Centrale",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "la-fuga-dallhades-parete-san-paolo-arco",
+    "routeName": "La Fuga dall'Hades",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "parodie-furcia-dai-fers",
+    "routeName": "Parodie",
+    "wallName": "Furcia dai Fers"
+  },
+  {
+    "slug": "ironie-furcia-dai-fers",
+    "routeName": "Ironie",
+    "wallName": "Furcia dai Fers"
+  },
+  {
+    "slug": "attacke-mumelterkopf-schlern",
+    "routeName": "Attacke",
+    "wallName": "Mumelterkopf-Schlern"
+  },
+  {
+    "slug": "osttiroler-marende-rienzwand",
+    "routeName": "Osttiroler Marende",
+    "wallName": "Rienzwand"
+  },
+  {
+    "slug": "ottovolante-bruneckerturm",
+    "routeName": "Ottovolante",
+    "wallName": "Bruneckerturm"
+  },
+  {
+    "slug": "via-catia-super-catia-croce-di-ceniga",
+    "routeName": "Via Catia",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "daumenlutscha-dreifingerspitze",
+    "routeName": "Daumenlutscha",
+    "wallName": "Dreifingerspitze"
+  },
+  {
+    "slug": "damoklesschwert-staller-sattel",
+    "routeName": "Damoklesschwert",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "spigolo-bianco-malcesine-gardasee",
+    "routeName": "Spigolo Bianco",
+    "wallName": "Malcesine"
+  },
+  {
+    "slug": "via-dell-arco-croce-di-ceniga",
+    "routeName": "Via dell Arco",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "weg-der-zeit-furchetta",
+    "routeName": "Weg der Zeit",
+    "wallName": "Furchetta"
+  },
+  {
+    "slug": "quelle-des-vergessens-pala-della-ghiaccia",
+    "routeName": "Quelle des Vergessens",
+    "wallName": "Pala della Ghiaccia"
+  },
+  {
+    "slug": "il-disertore-cima-nodice",
+    "routeName": "Il Disertore",
+    "wallName": "Cima Nodice"
+  },
+  {
+    "slug": "via-anima-senziente-cima-nodice",
+    "routeName": "Via Anima Senziente",
+    "wallName": "Cima Nodice"
+  },
+  {
+    "slug": "palma-croce-di-ceniga",
+    "routeName": "Palma",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "via-delle-cariti-arco-san-paolo",
+    "routeName": "Via delle Cariti",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "lcianton-dritter-sellaturm",
+    "routeName": "L‘Cianton",
+    "wallName": "Dritter Sellaturm"
+  },
+  {
+    "slug": "via-pungitopo-parete-san-paolo-nord",
+    "routeName": "Via Pungitopo",
+    "wallName": "Parete San Paolo Nord"
+  },
+  {
+    "slug": "via-siuxie-parete-san-paolo-nord",
+    "routeName": "Via Siuxie",
+    "wallName": "Parete San Paolo Nord"
+  },
+  {
+    "slug": "via-crucis-croce-di-ceniga",
+    "routeName": "Via Crucis",
+    "wallName": "Croce di Ceniga"
+  },
+  {
+    "slug": "lebensstil-kleiner-hochgall",
+    "routeName": "Lebensstil",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "in-fremden-landen-staller-sattel",
+    "routeName": "In fremden Landen",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "herbstzeitlose-kleiner-hochgall",
+    "routeName": "Herbstzeitlose",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "astapowo-1910-gottesfinger",
+    "routeName": "Astapowo 1910",
+    "wallName": "Gottesfinger"
+  },
+  {
+    "slug": "luca-franz-franceschini-cima-alle-coste-sud",
+    "routeName": "Luca Franz Franceschini",
+    "wallName": "Cima alle Coste Sud"
+  },
+  {
+    "slug": "via-david-cisles-odla",
+    "routeName": "via David",
+    "wallName": "Cisles Odla"
+  },
+  {
+    "slug": "dos-cervezas-delagoturm",
+    "routeName": "Dos Cervezas",
+    "wallName": "Delagoturm"
+  },
+  {
+    "slug": "via-sole-del-sud-val-di-ledro",
+    "routeName": "Via Sole del Sud",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "nostalgie-kleine-zinne-nordwand",
+    "routeName": "Nostalgie",
+    "wallName": "Kleine Zinne"
+  },
+  {
+    "slug": "maria-hilf-duerrenstein-suedwestwand",
+    "routeName": "Maria Hilf",
+    "wallName": "Dürrenstein Südwestwand"
+  },
+  {
+    "slug": "marry-me-riepenleite-kleiner-hochgall",
+    "routeName": "Marry Me",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "facelift-und-facelift-integrale-kleiner-hochgall",
+    "routeName": "Facelift und Facelift Integrale",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "orca-kleiner-hochgall",
+    "routeName": "Orca",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "via-della-principessa-torre-lisa",
+    "routeName": "via della Principessa",
+    "wallName": "Torre Lisa"
+  },
+  {
+    "slug": "somnium-neunerplatte",
+    "routeName": "Somnium",
+    "wallName": "Neunerplatte"
+  },
+  {
+    "slug": "via-amerigo-langkofelscharte",
+    "routeName": "Via Amerigo",
+    "wallName": "Langkofelscharte"
+  },
+  {
+    "slug": "wasserlaeufer",
+    "routeName": "Wasserläufer",
+    "wallName": null
+  },
+  {
+    "slug": "via-alessandro-avancini-valle-del-sarca",
+    "routeName": "Via Alessandro Avancini",
+    "wallName": "Valle del Sarca"
+  },
+  {
+    "slug": "via-plaisir-val-di-ledro",
+    "routeName": "Via Plaisir",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "il-gobbo-normalweg",
+    "routeName": "Il Gobbo Normalweg",
+    "wallName": null
+  },
+  {
+    "slug": "via-rosmarie-ciampanil-de-val",
+    "routeName": "via Rosmarie",
+    "wallName": "Ciampanil de Val"
+  },
+  {
+    "slug": "via-lisa-ciampanil-de-val",
+    "routeName": "via Lisa",
+    "wallName": "Ciampanil de Val"
+  },
+  {
+    "slug": "genussspecht-staller-sattel",
+    "routeName": "Genussspecht",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "hefe-im-kopf-staller-sattel",
+    "routeName": "Hefe im Kopf",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "jung-und-alt-staller-sattel",
+    "routeName": "Jung und Alt",
+    "wallName": "Staller Sattel"
+  },
+  {
+    "slug": "freccia-bis-erster-sellaturm",
+    "routeName": "Freccia bis",
+    "wallName": "Erster Sellaturm"
+  },
+  {
+    "slug": "nordwind-peitlerkofel",
+    "routeName": "Nordwind",
+    "wallName": "Peitlerkofel"
+  },
+  {
+    "slug": "the-clean-nose",
+    "routeName": "The Clean Nose",
+    "wallName": null
+  },
+  {
+    "slug": "via-del-bepi-colodri",
+    "routeName": "Via del Bepi",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "lincompiuta-colodri",
+    "routeName": "L‘Incompiuta",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "ey-de-net-parei-de-col-bechei",
+    "routeName": "Ey de Net",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "spina-de-mul-parei-de-col-bechei",
+    "routeName": "Spina de Mul",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "la-raieta-parei-de-col-bechei",
+    "routeName": "La Raieta",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "la-salvana-parei-de-col-bechei",
+    "routeName": "La Salvana",
+    "wallName": "Col Bechei"
+  },
+  {
+    "slug": "katia-monte-colodri",
+    "routeName": "Katia Monte",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "roberta-83-mit-buhl-verschneidung",
+    "routeName": "Roberta 83 mit Buhl-Verschneidung",
+    "wallName": null
+  },
+  {
+    "slug": "heimatliebe-gamsplatte",
+    "routeName": "Heimatliebe",
+    "wallName": "Gamsplatte Ifinger"
+  },
+  {
+    "slug": "sas-bece-westgrat",
+    "routeName": "Sas Bece Westgrat",
+    "wallName": null
+  },
+  {
+    "slug": "via-weiss-battisti-colli",
+    "routeName": "Via Weiss",
+    "wallName": "Battisti - Colli"
+  },
+  {
+    "slug": "rutschbohn",
+    "routeName": "Rutschbohn",
+    "wallName": null
+  },
+  {
+    "slug": "trockenstress",
+    "routeName": "Trockenstress",
+    "wallName": null
+  },
+  {
+    "slug": "humpelstilzchen",
+    "routeName": "Humpelstilzchen",
+    "wallName": null
+  },
+  {
+    "slug": "carpe-diem-pitl-ciampanil-de-val",
+    "routeName": "Carpe Diem",
+    "wallName": "Ciampanil de Val"
+  },
+  {
+    "slug": "via-luca-demetz-steviola",
+    "routeName": "Via Luca Demetz",
+    "wallName": "Steviola"
+  },
+  {
+    "slug": "via-elda-arco",
+    "routeName": "Via Elda",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "marino-stenico-rupe-secca",
+    "routeName": "Marino Stenico",
+    "wallName": "Rupe Secca"
+  },
+  {
+    "slug": "via-elia",
+    "routeName": "Via Elia",
+    "wallName": "Steviola"
+  },
+  {
+    "slug": "la-strada-grosse-zinne",
+    "routeName": "La Strada",
+    "wallName": "Große Zinne"
+  },
+  {
+    "slug": "via-spinelo-placche-parete-zebrate",
+    "routeName": "Via Spinelo",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "der-koenig-des-sees-il-re-del-lago",
+    "routeName": "Der König des Sees",
+    "wallName": "Cima Capi"
+  },
+  {
+    "slug": "kain-und-abel-caino-e-abele",
+    "routeName": "Kain und Abel",
+    "wallName": "Val di Ledro"
+  },
+  {
+    "slug": "la-piccola-piramide-anglone",
+    "routeName": "La piccola piramide",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-lecciomania-migliorata-arco",
+    "routeName": "Via Lecciomania Migliorata",
+    "wallName": "Arco"
+  },
+  {
+    "slug": "via-cane-trippa-placche-parete-zebrate",
+    "routeName": "Via Cane Trippa",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "via-dirade-arco-san-paolo",
+    "routeName": "Via Dirade",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-porci-con-le-ali-arco-san-paolo",
+    "routeName": "Via Porci con le ali",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "te-lo-do-io-il-colorado-cima-alle-coste",
+    "routeName": "Te lo do io il Colorado",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "le-scalette-dell-indria-anglone",
+    "routeName": "Le Scalette Dell Indria",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "via-roberto-parete-san-paolo-arco",
+    "routeName": "Via Roberto",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "guru-bassi",
+    "routeName": "Guru Bassi",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "via-trento-placche-parete-zebrate",
+    "routeName": "Via Trento",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "nuova-via-arco-san-paolo",
+    "routeName": "Nuova Via",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-mirko",
+    "routeName": "Via Mirko",
+    "wallName": "Steviola"
+  },
+  {
+    "slug": "via-nataraj-mandrea",
+    "routeName": "Via Nataraj",
+    "wallName": "Mandrea"
+  },
+  {
+    "slug": "spiderman",
+    "routeName": "Spiderman",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "in-ricordo-di-ale-parete-dallas",
+    "routeName": "In Ricordo di Ale",
+    "wallName": "Parete Dallas"
+  },
+  {
+    "slug": "selene-parete-san-paolo-arco",
+    "routeName": "Via Selene",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "heiligkreuzkofel-mittelpfeiler",
+    "routeName": "Heiligkreuzkofel",
+    "wallName": "Mittelpfeiler"
+  },
+  {
+    "slug": "schatten-der-grossen",
+    "routeName": "Schatten der Großen",
+    "wallName": null
+  },
+  {
+    "slug": "rabanser-2-sellaturm-nordwand",
+    "routeName": "Rabanser (2. Sellaturm Nordwand)",
+    "wallName": null
+  },
+  {
+    "slug": "lnein-meisules-dala-biesces",
+    "routeName": "L‘Nëin",
+    "wallName": "Mëisules dala Biesces"
+  },
+  {
+    "slug": "sisyphos-langkofel-nordostwand",
+    "routeName": "Sisyphos (Langkofel Nordostwand)",
+    "wallName": null
+  },
+  {
+    "slug": "aquafun-pisciadu",
+    "routeName": "Aquafun",
+    "wallName": "Pisciadu"
+  },
+  {
+    "slug": "oblivion-la-dorada",
+    "routeName": "Oblivion",
+    "wallName": "La Dorada"
+  },
+  {
+    "slug": "wolkenreise-florian-thamer-gedaechtnisweg-pilastro-di-misurina",
+    "routeName": "Wolkenreise",
+    "wallName": "Pilastro di Misurina"
+  },
+  {
+    "slug": "pritt-tony-il-telefonista-corno-di-bo",
+    "routeName": "Pritt",
+    "wallName": "Corno di Bo"
+  },
+  {
+    "slug": "via-spigolo-del-vento-due-laghi",
+    "routeName": "Via Spigolo del vento",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "via-fantatitoli-placche-parete-zebrate",
+    "routeName": "Via Fantatitoli",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "via-delle-ammoniti-arco-parete-san-paolo",
+    "routeName": "Via delle Ammoniti",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "maghi-i-maghetsch-meisules-dala-biesces",
+    "routeName": "Maghi i Maghetsch",
+    "wallName": "Mëisules dala Biesces"
+  },
+  {
+    "slug": "via-de-che-da-dlait-glueckturm",
+    "routeName": "via de chë da dlait",
+    "wallName": "Glückturm"
+  },
+  {
+    "slug": "tamersrock-sas-dai-tamersc",
+    "routeName": "Tamersrock",
+    "wallName": "Sas dai Tamersc"
+  },
+  {
+    "slug": "fluch-der-kamine-sas-dai-tamersc",
+    "routeName": "Fluch der Kamine",
+    "wallName": "Sas dai Tamersc"
+  },
+  {
+    "slug": "echo-der-zeit",
+    "routeName": "Echo der Zeit",
+    "wallName": null
+  },
+  {
+    "slug": "via-linda-arco",
+    "routeName": "Via Linda",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "mam-ilia-placche-parete-zebrate",
+    "routeName": "Man ilia",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "petri-heil-westliche-zinne",
+    "routeName": "Petri Heil",
+    "wallName": "Westliche Zinne"
+  },
+  {
+    "slug": "la-luna-argentea-cima-alle-coste",
+    "routeName": "La Luna Argentea",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "fiaba-nel-bosco-coste-dell-anglone",
+    "routeName": "Fiaba nel Bosco",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "zanzara-colodri",
+    "routeName": "Zanzara",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "esclusivamente-per-tutti-cima-alle-coste",
+    "routeName": "Esclusivamente per tutti",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "uranio",
+    "routeName": "Uranio",
+    "wallName": null
+  },
+  {
+    "slug": "il-sole-che-struttura-parete-san-paolo-sued",
+    "routeName": "Il sole che struttura",
+    "wallName": "Placconata"
+  },
+  {
+    "slug": "saturno",
+    "routeName": "Saturno",
+    "wallName": null
+  },
+  {
+    "slug": "via-caldo-inverno",
+    "routeName": "Via Caldo inverno",
+    "wallName": null
+  },
+  {
+    "slug": "dinosauri-cima-alle-coste",
+    "routeName": "Dinosauri",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "das-erbe-der-vaeter",
+    "routeName": "Das Erbe der Väter",
+    "wallName": null
+  },
+  {
+    "slug": "pilastro-massud",
+    "routeName": "Pilastro Massud",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "lotta-con-lalpe",
+    "routeName": "Lotta con l'Alpe",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "grosser-ifinger-suedwestgrat",
+    "routeName": "Großer Ifinger Südwestgrat",
+    "wallName": null
+  },
+  {
+    "slug": "black-pearl",
+    "routeName": "Black Pearl",
+    "wallName": "Langental"
+  },
+  {
+    "slug": "fata-morgana-2-sellaturm-nordwand",
+    "routeName": "Fata Morgana (2. Sellaturm Nordwand)",
+    "wallName": null
+  },
+  {
+    "slug": "glueckturm-westkante",
+    "routeName": "Glückturm Westkante",
+    "wallName": null
+  },
+  {
+    "slug": "vintage-pilastro-di-misurina",
+    "routeName": "Vintage",
+    "wallName": "Pilastro di Misurina"
+  },
+  {
+    "slug": "gross-pfeiler-teufelswand",
+    "routeName": "Gross",
+    "wallName": "Teufelswand"
+  },
+  {
+    "slug": "oestlicher-mur-de-pisciadu-nordostpfeiler-dalla-chiesa",
+    "routeName": "Östlicher Mur de Pisciadu",
+    "wallName": "Monte Piano Nordwand"
+  },
+  {
+    "slug": "bramosia-scura",
+    "routeName": "Bramosia Scura",
+    "wallName": null
+  },
+  {
+    "slug": "kavalleriegrat-hochplatte",
+    "routeName": "Kavalleriegrat",
+    "wallName": "Hochplatte"
+  },
+  {
+    "slug": "hart-aber-fair",
+    "routeName": "Hart aber Fair",
+    "wallName": "La Dorada"
+  },
+  {
+    "slug": "traverso-al-cielo",
+    "routeName": "Traverso al Cielo",
+    "wallName": null
+  },
+  {
+    "slug": "lo-spigolo-nascosto-due-laghi",
+    "routeName": "Lo spigolo nascosto",
+    "wallName": "Due Laghi"
+  },
+  {
+    "slug": "aller-anfang-ist-schwer-klando-huachgoll-suedostwand",
+    "routeName": "Aller Anfang ist schwer",
+    "wallName": "Klando Huachgoll"
+  },
+  {
+    "slug": "suppmkaschpo-kleiner-hochgall-suedostwand",
+    "routeName": "Suppmkaschpo",
+    "wallName": "Kleiner Hochgall"
+  },
+  {
+    "slug": "rosanna-klando-huachgoll-suedostwand",
+    "routeName": "Rosanna",
+    "wallName": "Klando Huachgoll"
+  },
+  {
+    "slug": "via-bask",
+    "routeName": "Via Bask",
+    "wallName": null
+  },
+  {
+    "slug": "moon-bears-picol-dain",
+    "routeName": "Moon Bears",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "dolomitspit-sass-ciampac",
+    "routeName": "Dolomitspit",
+    "wallName": "Sass Ciampac"
+  },
+  {
+    "slug": "rita-placche-parete-zebrate-sonnenplatten",
+    "routeName": "Rita",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "prima-ballerina",
+    "routeName": "Prima Ballerina",
+    "wallName": null
+  },
+  {
+    "slug": "voodoo-zauber-heiligkreuzkofel",
+    "routeName": "Voodoo Zauber",
+    "wallName": "Heiligkreuzkofel"
+  },
+  {
+    "slug": "cesare-levis-diedro-manolo",
+    "routeName": "Cesare Levis (Diedro Manolo)",
+    "wallName": null
+  },
+  {
+    "slug": "direttissima-loss",
+    "routeName": "Direttissima Loss",
+    "wallName": null
+  },
+  {
+    "slug": "via-pantarei-parete-san-paolo-arco",
+    "routeName": "Via Pantarei",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-concordia-san-paolo-arco",
+    "routeName": "Via Concordia",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "weg-der-neugier",
+    "routeName": "Weg der Neugier",
+    "wallName": null
+  },
+  {
+    "slug": "via-italia-1961",
+    "routeName": "Via Italia 1961",
+    "wallName": null
+  },
+  {
+    "slug": "neolit",
+    "routeName": "Neolit",
+    "wallName": "La Dorada"
+  },
+  {
+    "slug": "spassbremse",
+    "routeName": "Spaßbremse",
+    "wallName": null
+  },
+  {
+    "slug": "kalte-platte-judturm",
+    "routeName": "Kalte Platte",
+    "wallName": "Judturm"
+  },
+  {
+    "slug": "besser-spaet-als-nie",
+    "routeName": "Besser spät als Nie",
+    "wallName": null
+  },
+  {
+    "slug": "via-il-mercurio-serpeggiante-cima-alle-coste",
+    "routeName": "Via Il Mercurio serpeggiante",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "via-la-cengia-rossa-arco",
+    "routeName": "Via la cengia rossa",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "wuestenblume-heiligkreuzkofel",
+    "routeName": "Wüstenblume",
+    "wallName": "Heiligkreuzkofel"
+  },
+  {
+    "slug": "anrainerproblem",
+    "routeName": "Anrainerproblem",
+    "wallName": "Pfattner Wände"
+  },
+  {
+    "slug": "gratta-e-vinci-sas-dai-tamersc",
+    "routeName": "Gratta e vinci",
+    "wallName": "Sas dai Tamersc"
+  },
+  {
+    "slug": "rien-ne-va-plus-sass-ciampac",
+    "routeName": "Rien ne va plus",
+    "wallName": "Sass Ciampac"
+  },
+  {
+    "slug": "messner-fuehre-2-sellaturm-direkte-nordwand",
+    "routeName": "Messner Führe (2. Sellaturm Direkte Nordwand)",
+    "wallName": null
+  },
+  {
+    "slug": "kletterweg-partschinser-wasserfall",
+    "routeName": "Kletterweg Partschinser Wasserfall",
+    "wallName": null
+  },
+  {
+    "slug": "via-due-piccoli-pilastri-arco-parete-san-paolo",
+    "routeName": "Via Due piccoli Pilastri",
+    "wallName": "Parete San Paolo Nord"
+  },
+  {
+    "slug": "jaufenspitze-nordkante-jaufenkante",
+    "routeName": "Jaufenspitze Nordkante",
+    "wallName": "Jaufenkante"
+  },
+  {
+    "slug": "grosse-micheluzzi-fuehre",
+    "routeName": "Grosse Micheluzzi Führe",
+    "wallName": null
+  },
+  {
+    "slug": "via-del-46-parallelo-placche-parete-zebrate",
+    "routeName": "Via del 46 Parallelo",
+    "wallName": "Placche Zebrate"
+  },
+  {
+    "slug": "via-del-92-congresso-monte-baone-arco",
+    "routeName": "Via del 92 Congresso",
+    "wallName": "Monte Baone Arco"
+  },
+  {
+    "slug": "ohne-rauch-stirbst-du-auch",
+    "routeName": "Ohne Rauch stirbst du auch",
+    "wallName": null
+  },
+  {
+    "slug": "papa-giovanni-paolo-ii",
+    "routeName": "Papa Giovanni Paolo II",
+    "wallName": null
+  },
+  {
+    "slug": "no-credit-tofana-di-rozes",
+    "routeName": "No Credit",
+    "wallName": "Tofana di Rozes"
+  },
+  {
+    "slug": "schubert-piz-ciavazes",
+    "routeName": "Schubert",
+    "wallName": "Piz Ciavazes"
+  },
+  {
+    "slug": "tricolorekante-pilastro-del-rifugio",
+    "routeName": "Tricolorekante (Pilastro del Rifugio)",
+    "wallName": null
+  },
+  {
+    "slug": "westpfeiler-ohrfeige",
+    "routeName": "Westpfeiler",
+    "wallName": "Ohrfeige"
+  },
+  {
+    "slug": "scharfe-helene",
+    "routeName": "Scharfe Helene",
+    "wallName": null
+  },
+  {
+    "slug": "guetl-joas",
+    "routeName": "Gütl / Joas",
+    "wallName": null
+  },
+  {
+    "slug": "via-irma-piz-ciavazes",
+    "routeName": "Via Irma",
+    "wallName": "Piz Ciavazes"
+  },
+  {
+    "slug": "das-orakel-lagazuoi",
+    "routeName": "Das Orakel",
+    "wallName": "Lagazuoi"
+  },
+  {
+    "slug": "via-sabina-arco",
+    "routeName": "Via Sabina",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "torre-juac-via-del-rifugio",
+    "routeName": "Torre Juac",
+    "wallName": "Via del Rifugio"
+  },
+  {
+    "slug": "via-heli",
+    "routeName": "Via HeLi",
+    "wallName": "Coste dell'Anglone"
+  },
+  {
+    "slug": "cassin-nordwand-westliche-zinne",
+    "routeName": "Cassin",
+    "wallName": "Westliche Zinne"
+  },
+  {
+    "slug": "das-privileg",
+    "routeName": "Das Privileg",
+    "wallName": null
+  },
+  {
+    "slug": "via-giovanni-segantini",
+    "routeName": "Via Giovanni Segantini",
+    "wallName": "Colodri"
+  },
+  {
+    "slug": "via-heidi-neunerplatte",
+    "routeName": "Via Heidi",
+    "wallName": "Neunerplatte"
+  },
+  {
+    "slug": "schleierkante-nord-westkante",
+    "routeName": "Schleierkante",
+    "wallName": "Nord-Westkante"
+  },
+  {
+    "slug": "cima-tosa-brenta-normalweg",
+    "routeName": "Cima Tosa",
+    "wallName": "Brenta Normalweg"
+  },
+  {
+    "slug": "icterus-erster-sellaturm",
+    "routeName": "Icterus",
+    "wallName": "Erster Sellaturm"
+  },
+  {
+    "slug": "neunerplatte-messner-fuehre",
+    "routeName": "Neunerplatte Messner Führe",
+    "wallName": null
+  },
+  {
+    "slug": "1-sellaturm-suedostwand-kostner",
+    "routeName": "1. Sellaturm Südostwand Kostner",
+    "wallName": null
+  },
+  {
+    "slug": "via-dei-ciclamini-lastoni-di-dro",
+    "routeName": "Via dei Ciclamini",
+    "wallName": "Lastoni di Dro"
+  },
+  {
+    "slug": "kleine-micheluzzi",
+    "routeName": "Kleine Micheluzzi",
+    "wallName": null
+  },
+  {
+    "slug": "westwand-piaz-delago-bzw-duelfer",
+    "routeName": "Westwand Piaz-Delago bzw. Dülfer",
+    "wallName": null
+  },
+  {
+    "slug": "westwand-dibona",
+    "routeName": "Westwand",
+    "wallName": "Dibona"
+  },
+  {
+    "slug": "dimai-direkt-cinque-torri",
+    "routeName": "Dimai Direkt",
+    "wallName": "Cinque Torri"
+  },
+  {
+    "slug": "via-miriam",
+    "routeName": "Via Miriam",
+    "wallName": null
+  },
+  {
+    "slug": "le-strane-voglie-di-amelie",
+    "routeName": "Le Strane Voglie di Amelie",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "via-calliope-parete-san-paolo",
+    "routeName": "Via Calliope",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-adonis-parete-san-paolo",
+    "routeName": "Via Adonis",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-zeni",
+    "routeName": "Via Zeni",
+    "wallName": null
+  },
+  {
+    "slug": "sieglindekante",
+    "routeName": "Sieglindekante",
+    "wallName": null
+  },
+  {
+    "slug": "via-aganippe-arco-san-paolo",
+    "routeName": "Via Aganippe",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "via-nereidi-arco-san-paolo",
+    "routeName": "Via Nereidi",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "sole-e-pioggia-lastoni-di-dro",
+    "routeName": "Sole e pioggia",
+    "wallName": "Lastoni di Dro"
+  },
+  {
+    "slug": "dimensione-terzo-lastoni-di-dro",
+    "routeName": "Dimensione terzo",
+    "wallName": "Lastoni di Dro"
+  },
+  {
+    "slug": "la-prima-lezione-per-i-piedi-lastoni-di-dro",
+    "routeName": "La prima lezione per i piedi",
+    "wallName": "Lastoni di Dro"
+  },
+  {
+    "slug": "suedostwand-fedele",
+    "routeName": "Südostwand-Fedele",
+    "wallName": null
+  },
+  {
+    "slug": "egger-sauscheck-kleine-zinne",
+    "routeName": "Egger",
+    "wallName": "Kleine Zinne"
+  },
+  {
+    "slug": "preussriss",
+    "routeName": "Preußriss",
+    "wallName": null
+  },
+  {
+    "slug": "comici-grosse-zinne-nordwand",
+    "routeName": "Comici",
+    "wallName": "Große Zinne"
+  },
+  {
+    "slug": "via-la-bellezza-della-venere-cima-alle-coste",
+    "routeName": "Via La bellezza della venere",
+    "wallName": "Cima alle Coste"
+  },
+  {
+    "slug": "ortler-normalweg-ortles-via-normale",
+    "routeName": "Ortler Normalweg",
+    "wallName": "Ortles Via Normale"
+  },
+  {
+    "slug": "ortler-hintergrat",
+    "routeName": "Ortler Hintergrat",
+    "wallName": null
+  },
+  {
+    "slug": "via-degli-amici-sarcetal-arco",
+    "routeName": "Via degli Amici",
+    "wallName": "Monte Brento"
+  },
+  {
+    "slug": "via-transylvania-arco",
+    "routeName": "Via Transylvania",
+    "wallName": "Arco"
+  },
+  {
+    "slug": "paternkofel-nordnordwest-kante",
+    "routeName": "Paternkofel Nordnordwest-Kante",
+    "wallName": null
+  },
+  {
+    "slug": "helena-parete-san-paolo-arco",
+    "routeName": "Helena",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "ape-maia-biene-maja-san-paolo-arco",
+    "routeName": "Ape Maia",
+    "wallName": "Parete San Paolo"
+  },
+  {
+    "slug": "hasse-brandler-grosse-zinne",
+    "routeName": "Hasse Brandler Große Zinne",
+    "wallName": null
+  },
+  {
+    "slug": "malsiner-moroder",
+    "routeName": "Malsiner",
+    "wallName": "Moroder"
+  },
+  {
+    "slug": "primi-sogni-arco",
+    "routeName": "Primi Sogni",
+    "wallName": "Arco"
+  },
+  {
+    "slug": "cinque-stagioni-spigolo-sud-arco",
+    "routeName": "Cinque Stagioni + Spigolo Sud Arco",
+    "wallName": null
+  },
+  {
+    "slug": "aspettando-martino-rupe-secca",
+    "routeName": "Aspettando Martino",
+    "wallName": "Rupe Secca"
+  },
+  {
+    "slug": "orizzonti-dolomitici",
+    "routeName": "Orizzonti Dolomitici",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "amazonia",
+    "routeName": "Amazonia",
+    "wallName": "Piccolo Dain"
+  },
+  {
+    "slug": "delagokante-delagoturm",
+    "routeName": "Delagokante",
+    "wallName": "Delagoturm"
+  },
+  {
+    "slug": "dimaieoetvoes-grohmannspitze-suedwand",
+    "routeName": "Dimai / Eötvös",
+    "wallName": "Grohmannspitze"
+  },
+  {
+    "slug": "hexenstein-suedkante",
+    "routeName": "Hexenstein Sass de Stria Südkante",
+    "wallName": null
+  }
+]

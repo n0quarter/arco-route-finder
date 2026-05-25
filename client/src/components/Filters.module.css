@@ -1,0 +1,89 @@
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 0.25rem;
+}
+
+/* ── Exposure hero ── */
+.exposureSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.exposureHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.exposureTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text1);
+}
+
+.exposureHint {
+  font-size: 0.78rem;
+  color: var(--text2);
+}
+
+/* ── Dropdown row ── */
+.dropdownRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.dropdownRow select {
+  max-width: 180px;
+}
+
+/* ── Search + meta ── */
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.search {
+  flex: 1;
+  min-width: 200px;
+  max-width: 360px;
+}
+
+.count {
+  font-size: 0.82rem;
+  color: var(--text2);
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.viewToggle {
+  display: flex;
+  gap: 2px;
+}
+
+.viewBtn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text2);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.viewBtn.viewActive {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
